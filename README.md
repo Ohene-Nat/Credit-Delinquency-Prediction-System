@@ -26,3 +26,6 @@ Credit-Card-Delinquency-Ghana/
 └── README.md
 ```
 
+## Project Status
+
+The project is currently at the research documentation stage. Further chapters, implementation details, datasets, and experimental results will be added as the research progresses.
