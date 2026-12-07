@@ -3,3 +3,9 @@
 ## Overview
 This project focuses on the study of credit card delinquency in Ghana. It aims to provide an academic foundation for understanding the factors associated with credit card delinquency and the challenges surrounding repayment behaviour.
 
+## Project Documentation
+The repository currently contains the first chapter of the research document.
+
+### File Included
+- `Chapter_One_Credit_Card_Delinquency_Ghana.docx` – Contains Chapter One of the research project.
+
