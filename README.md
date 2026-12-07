@@ -17,3 +17,12 @@ To access the research document:
 2. Locate the `Chapter_One_Credit_Card_Delinquency_Ghana.docx` file.
 3. Open it using Microsoft Word or any compatible document editor.
 
+## Project Structure
+
+```text
+Credit-Card-Delinquency-Ghana/
+│
+├── Chapter_One_Credit_Card_Delinquency_Ghana.docx
+└── README.md
+```
+
